@@ -14,6 +14,7 @@ LocalDate myObj = LocalDate.now();
 System.out.println(myObj); 
 
 // Formatter 
+private static final Logger log = LoggerFactory.getLogger(CurrencyController.class);
 private final DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd.MM.yyyy HH:mm:ss");
 
 log.info("Fetching base currencies at {}", LocalDateTime.now().format(formatter));
