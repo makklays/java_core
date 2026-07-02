@@ -1,4 +1,13 @@
 
+Hexagonal Architecture (Гексагональная архитектура) — это архитектурный стиль, предложенный Alistair Cockburn, 
+цель которого — сделать бизнес-логику полностью независимой от базы данных, UI, REST, Kafka, внешних API и любых технологий.
+
+Ее еще называют:
+ - Ports and Adapters
+ - Onion Architecture (очень похожа)
+ - Clean Architecture (имеет ту же идею, но немного другую организацию)
+
+
 DOMAIN 
 [ Entities, Value objects ]
 
@@ -9,6 +18,36 @@ FRAMEWORK
 [ Input adapter, Output adapter ]
 
 User --> Input adapter --> Input port --> Application Hexagonal --> Output port --> Output adapter (SQL Adapter, REST Adapter, File Adapter) --> Database 
+
+
+Небольшое уточнение к схеме:
+
+DOMAIN
+ ├── Entities
+ ├── Value Objects
+ └── Domain Services
+
+APPLICATION
+ ├── Use Cases
+ ├── Input Ports
+ ├── Output Ports
+ ├── Commands / Queries
+ └── Application Services
+
+INFRASTRUCTURE (Framework)
+ ├── Input Adapters
+ │     ├── REST
+ │     ├── GraphQL
+ │     ├── CLI
+ │     └── Kafka Consumer
+ │
+ └── Output Adapters
+       ├── JPA / SQL
+       ├── REST Client
+       ├── Kafka Producer
+       ├── File Storage
+       ├── SMTP
+       └── Redis
 
 
 //
