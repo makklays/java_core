@@ -13,5 +13,10 @@ LocalDate myObj = LocalDate.now();
 // 2024-11-03 
 System.out.println(myObj); 
 
+// Formatter 
+private final DateTimeFormatter formatter = DateTimeFormatter.ofPattern("dd.MM.yyyy HH:mm:ss");
+
+log.info("Fetching base currencies at {}", LocalDateTime.now().format(formatter));
+
 
 //
