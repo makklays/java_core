@@ -1,0 +1,15 @@
+
+DOMAIN 
+[ Entities, Value objects ]
+
+APPLICATION 
+[ Use cases, Input ports, Output ports ]
+
+FRAMEWORK 
+[ Input adapter, Output adapter ]
+
+User --> Input adapter --> Input port --> Application Hexagonal --> Output port --> Output adapter (SQL Adapter, REST Adapter, File Adapter) --> Database 
+
+
+//
+
