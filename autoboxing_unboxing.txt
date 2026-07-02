@@ -1,0 +1,16 @@
+
+String s = "123";
+
+Integer.parseInt(s);  - возвращает примитив 
+Integer.valueOf(s);   - возвращает объект 
+
+
+int num1 = Integer.parseInt(s);        // Чистый примитив. Примитив пишется в примитив.
+Integer num2 = Integer.valueOf(s);     // Чистый объект. Объект пишется в объект.
+
+Integer num3 = Integer.parseInt(s);    // Автобоксинг. Метод вернул примитив, но Java сама обернула его в объект Integer.
+int num4 = Integer.valueOf(s);         // Анбоксинг. Метод вернул объект, но Java сама вытащила из него примитив int.
+
+
+//
+
