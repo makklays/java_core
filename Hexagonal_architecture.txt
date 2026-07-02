@@ -50,5 +50,90 @@ INFRASTRUCTURE (Framework)
        └── Redis
 
 
+Мой опыт по испанскому рынку (банки, консалтинг, продуктовые компании) показывает следующее.
+Что чаще всего используют.
+
+На практике это обычно не "чистый" Hexagon из книги, а смесь:
+
+- Hexagonal Architecture
+- DDD (Domain-Driven Design)
+- CQRS (иногда, но далеко не всегда)
+- Spring Boot
+- Maven/Gradle
+- JPA/Hibernate
+- Flyway или Liquibase
+
+Получается примерно такая структура.
+src/main/java
+com.company.crm
+
+├── domain
+│   ├── model
+│   ├── valueobject
+│   ├── exception
+│   ├── repository
+│   └── service
+│
+├── application
+│   ├── usecase
+│   ├── port
+│   │     ├── in
+│   │     └── out
+│   ├── dto
+│   ├── command
+│   ├── query
+│   └── mapper
+│
+├── infrastructure
+│   ├── persistence
+│   │      ├── entity
+│   │      ├── repository
+│   │      └── adapter
+│   │
+│   ├── rest
+│   │      ├── controller
+│   │      └── advice
+│   │
+│   ├── config
+│   ├── security
+│   ├── kafka
+│   ├── client
+│   └── mapper
+│
+└── Application.java
+
+Это, пожалуй, самый распространённый вариант.
+
+
+crm
+
+├── domain
+│   ├── model
+│   ├── valueobject
+│   ├── repository
+│   └── service
+│
+├── application
+│   ├── port
+│   │   ├── in
+│   │   └── out
+│   ├── usecase
+│   ├── command
+│   ├── query
+│   └── mapper
+│
+├── infrastructure
+│   ├── rest
+│   ├── persistence
+│   ├── security
+│   ├── config
+│   ├── kafka
+│   └── client
+│
+└── shared
+
+Это очень близко к тому, что ожидают увидеть на собеседованиях и в реальных Java-проектах в Испании. 
+Такая структура выглядит современной, остаётся простой в сопровождении и хорошо демонстрирует понимание принципов Hexagonal Architecture без излишнего усложнения.
+
 //
 
