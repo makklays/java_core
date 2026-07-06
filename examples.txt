@@ -40,4 +40,46 @@ for(i = 0; i < myArr.length; i++) {
 // 1 
 
 
+//-----------------------------------------------------
+
+Upcasting (Восходящее приведение)
+
+String str = "Hello";
+Object obj = str; // Неявное приведение (Upcasting) — всегда безопасно
+
+Downcasting (Нисходящее приведение)
+
+Object obj = "Hello";
+String str = (String) obj; // Явное приведение (Downcasting)
+
+Оператор instanceof
+
+Object obj = "Hello";
+if (obj instanceof String) {
+    String str = (String) obj; // Теперь это на 100% безопасно
+    System.out.println(str.length());
+}
+
+String str = "Hi";
+boolean isObject = str instanceof Object;    // true
+boolean isCharSequence = str instanceof CharSequence; // true (интерфейс)
+
+Современный подход: Pattern Matching (Java 14+)
+
+Object obj = "Hello";
+// Проверка и создание новой переменной `str` в одну строку
+if (obj instanceof String str) {
+    // Внутри блока if переменная `str` уже имеет тип String
+    System.out.println(str.length()); 
+}
+
+Область видимости переменной (Flow Scoping)
+
+// Переменная str доступна в правой части оператора &&
+if (obj instanceof String str && str.length() > 5) {
+    System.out.println(str);
+}
+
+
 // 
+
