@@ -12,3 +12,18 @@
 - Pass a review - пройти ревью
 - Mitigate risks - снизить риски
 
+- Leverage data - использовать данные
+- Optimize performance - оптимизировать производительность
+- Ensure scalability - обеспечить маштабируемость
+- Debug the code - отлаживать код
+- Monitor metrics - отслеживать метрики
+- Implement a pattern - внедрить паттерн
+- Configure the environment - настрокить окружение
+- Reduce latency - уменьшить задержку
+- Handle exceptions - обрабатывать исключения
+- Maintain availability - поддерживать доступность
+- Automate the process - автоматизировать процесс 
+- Refactor the codebase - рефакторить кодовую базу
+- Troubleshoot the error - устранять ошибку
+- Integrate services - интегрировать сервисы
+- Secure the infrastructure - обезопасить инфраструктуру
