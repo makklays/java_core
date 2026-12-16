@@ -44,7 +44,7 @@
 - Make an adjustment - внести корректировку 
 - Take a look - взглянуть
 - Make progress - делать успехи
-- Do the diches - мыть посуду
+- Do the dishes - мыть посуду
 - Break a promise - нарушить обещание
 - Save energy - экономить энергию
 - Lose patience - терять терпение
