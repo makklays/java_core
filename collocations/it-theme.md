@@ -113,3 +113,15 @@
 - Buy a souvenir - покупать сувенир 
 - Go sightseeing - осматривать достопримечательности 
 
+# Work collocations 
+- Establish rapport - наладить контакт 
+- Share insights - делиться идеями 
+- Address concerns - решать вопросы 
+- Build consensus - достигать согласия 
+- Provide feedback - давать обратную связь 
+- Delegate tasks - делегировать задачи 
+- Track progress - отслеживать прогресс 
+- Support initiatives - поддерживать инициативы 
+- Facilitate discussions - помогать в проведении дискуссий 
+- Respect boundaries - уважать границы 
+
