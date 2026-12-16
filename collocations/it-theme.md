@@ -90,4 +90,14 @@
 - Scorching heat - палящая жара 
 - Bitter cold - лютый холод 
 
- 
+# Health collocations 
+- Catch a cold - подхватить простуду 
+- Observe bed rest - соблюдать постельный режим 
+- Complain of pain - жаловаться на боль 
+- Take medicine - принимать лекарство 
+- Make an appointment - записаться на прием 
+- Have a check-up - проходить медосмотр 
+- Relieve pain - облегчить боль 
+- Prescribe treatment - назначить лечение 
+- Recover from surgery - восстанавливаться после операции 
+
