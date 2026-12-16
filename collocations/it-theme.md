@@ -79,4 +79,15 @@
 - Sign a contract - подписать контракт 
 - Build a reputation - создать репутацию
 
-  
+# Weather collocations 
+- Fierce wind - свирепый ветер 
+- Heavy downpour - проливной дождь
+- Thick fog - густой туман
+- Freezing temperatures - сильные заморозки 
+- Mild climate - мягкий климат
+- Severe weather - суровая погода 
+- Light breeze - легкий ветерок 
+- Scorching heat - палящая жара 
+- Bitter cold - лютый холод 
+
+ 
