@@ -41,7 +41,7 @@
 - Have an argument - поспорить
 - Call a truce - заключать перемирие 
 - Make a decision - принять решение
-- Have seconds throughts - засомневаться
+- Have seconds thoughts - засомневаться
 - Make an adjustment - внести корректировку 
 - Take a look - взглянуть
 
