@@ -1,4 +1,3 @@
-
 # IT Collocations 
 
 - Deploy a features - развернуть функционал
@@ -11,6 +10,7 @@
 - Refactor code - рефакторить код
 - Pass a review - пройти ревью
 - Mitigate risks - снизить риски
+
 
 - Leverage data - использовать данные
 - Optimize performance - оптимизировать производительность
