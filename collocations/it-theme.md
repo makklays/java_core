@@ -58,4 +58,12 @@
 - Keep control - сохранять контроль
 - Make a change - внести изменения
 - Lose track - потерять счет
+- Keep in touch - поддерживать связь
+- Make a choice - сделать выбор
+- Do a favor - оказать услугу
+- Take a chance - рискнуть
+- Have a seat - присаживаться
+- Pay a visit - нанести визит
+- Keep a secret - хранить секрет 
+- Lose hope - терять надежду
 
