@@ -43,4 +43,13 @@
 - Have seconds thoughts - засомневаться
 - Make an adjustment - внести корректировку 
 - Take a look - взглянуть
+- Make progress - делать успехи
+- Do the diches - мыть посуду
+- Break a promise - нарушить обещание
+- Save energy - экономить энергию
+- Lose patience - терять терпение
+- Make a phone call - звонить по телефону
+- Pay attention - обращать внимание
+- Take a break - сделать перерыв
 
+- 
