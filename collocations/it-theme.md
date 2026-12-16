@@ -51,5 +51,11 @@
 - Make a phone call - звонить по телефону
 - Pay attention - обращать внимание
 - Take a break - сделать перерыв
+- Keep a promise - держать обещание
+- Reach an agreement - прийти к соглашению
+- Catch a cold - простудиться
+- Make an effort - приложить усилия
+- Keep control - сохранять контроль
+- Make a change - внести изменения
+- Lose track - потерять счет
 
- 
