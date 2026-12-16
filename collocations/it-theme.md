@@ -67,3 +67,16 @@
 - Keep a secret - хранить секрет 
 - Lose hope - терять надежду
 
+# Business collocations 
+- Set up a business - открыть бизнес
+- Launch a product - запустить продукт
+- Close a deal - заключить сделку 
+- Conduct negotiations - вести переговоры 
+- Make a profit - получить прибыль
+- Cut costs - сократить расходы 
+- Meet a deadline - уложиться в срок 
+- Take over a company - поглотить компанию 
+- Sign a contract - подписать контракт 
+- Build a reputation - создать репутацию
+
+  
