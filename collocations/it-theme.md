@@ -11,7 +11,6 @@
 - Refactor code - рефакторить код
 - Pass a review - пройти ревью
 - Mitigate risks - снизить риски
-
 - Leverage data - использовать данные
 - Optimize performance - оптимизировать производительность
 - Ensure scalability - обеспечить маштабируемость
