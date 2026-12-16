@@ -101,3 +101,15 @@
 - Prescribe treatment - назначить лечение 
 - Recover from surgery - восстанавливаться после операции 
 
+# Travel collocations 
+- Book a flight - забронировать авиабилет 
+- Cancel a reservation - отменить бронь 
+- Catch a train - успеть на поезд 
+- Miss a connection - опоздать на пересадку 
+- Explore a city - исследовать город 
+- Stay in a hotel - остановиться в отеле 
+- Pack luggage - упаковать багаж 
+- Board a plane - сесть на самолет 
+- Buy a souvenir - покупать сувенир 
+- Go sightseeing - осматривать достопримечательности 
+
