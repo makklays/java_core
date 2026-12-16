@@ -1,4 +1,5 @@
 # IT Collocations 
+(Author: Akexander Kuziv)
 
 - Deploy a features - развернуть функционал
 - Resolve an issue - решить проблему
@@ -10,7 +11,6 @@
 - Refactor code - рефакторить код
 - Pass a review - пройти ревью
 - Mitigate risks - снизить риски
-
 
 - Leverage data - использовать данные
 - Optimize performance - оптимизировать производительность
@@ -27,3 +27,21 @@
 - Troubleshoot the error - устранять ошибку
 - Integrate services - интегрировать сервисы
 - Secure the infrastructure - обезопасить инфраструктуру
+
+# Everyday Collocations
+- Make a mistake - совершить ошибку
+- Do your best - сделать все возможное
+- Do damage - нанести ущерб
+- Break a habit - избавиться от привычки 
+- Save time - сэкономить время
+- Lose your balance - потерять равновесие
+- Pay a compliment - сделать комплимент
+- Take action - принять меры
+- Fall ill - заболеть
+- Have an argument - поспорить
+- Call a truce - заключать перемирие 
+- Make a decision - принять решение
+- Have seconds throughts - засомневаться
+- Make an adjustment - внести корректировку 
+- Take a look - взглянуть
+
