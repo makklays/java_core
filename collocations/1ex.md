@@ -1,4 +1,4 @@
-# IT Collocations 
+# English Collocations in Use
 (Author: Akexander Kuziv)
 
 ### Elementary
